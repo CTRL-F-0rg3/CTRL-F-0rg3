@@ -38,7 +38,7 @@ Bench equipment, soldering station, and physical prototyping tools. Actively inv
 
 ## Key Projects
 
-### [TrangorgeOS](https://github.com/CTRL-F-0rg3/TrangorgeOS)
+### [KosixOS](https://github.com/CTRL-F-0rg3/KosixOS)
 A modern bare-metal operating system built on a custom **Separated Tri-Partition Architecture** (*Architektura Trójpodziału Rozdzielnego*).
 - **Architecture:** Replaces standard hybrid/microkernels by enforcing strict driver isolation, modular trust domains, and fine-grained kernel policy enforcement over all system data flows.
 - **Memory Management:** Features a fully custom, bare-metal memory management subsystem and dynamic allocator written entirely in C.
