@@ -9,7 +9,7 @@
 
 I focus on a **strict from-scratch philosophy**: understanding low-level systems and hardware execution models by implementing every layer ground-up without third-party frameworks. 
 
-My primary work revolves around **TrangorgeOS** and its custom driver policy architecture, alongside direct hardware engineering, RISC-V design research, and bare-metal C/Rust systems development.
+My primary work revolves around **KosixOS** and its custom driver policy architecture, alongside direct hardware engineering, RISC-V design research, and bare-metal C/Rust systems development.
 
 
 
